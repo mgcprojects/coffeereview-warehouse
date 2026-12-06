@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+data/raw/*.csv
+results/model/lora_adapter/
+results/model/lora_adapter_checkpoint/

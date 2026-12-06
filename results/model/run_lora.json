@@ -1,0 +1,17 @@
+{
+  "arm": "lora",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": "results/model/lora_adapter",
+  "splits": [
+    "test"
+  ],
+  "rows": 1056,
+  "parse_failures": 0,
+  "fallback_rating": 90.85401015228426,
+  "n_shots": 0,
+  "seconds": 70.7,
+  "resumed": false,
+  "peak_vram_gb": 1.86,
+  "device": "NVIDIA GeForce RTX 2060",
+  "finished": "2026-11-15 13:10:22"
+}

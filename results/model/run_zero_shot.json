@@ -1,0 +1,17 @@
+{
+  "arm": "zero_shot",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": null,
+  "splits": [
+    "test"
+  ],
+  "rows": 1056,
+  "parse_failures": 9,
+  "fallback_rating": 90.85401015228426,
+  "n_shots": 0,
+  "seconds": 46.2,
+  "resumed": false,
+  "peak_vram_gb": 1.54,
+  "device": "NVIDIA GeForce RTX 2060",
+  "finished": "2026-11-15 12:23:57"
+}

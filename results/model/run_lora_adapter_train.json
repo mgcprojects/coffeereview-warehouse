@@ -1,0 +1,76 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "config": {
+    "epochs": 2,
+    "batch_size": 4,
+    "grad_accum": 4,
+    "lr": 0.0002,
+    "warmup": 0.03,
+    "max_len": 384,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "eval_every": 100,
+    "save_every": 50
+  },
+  "four_bit": true,
+  "train_rows": 4925,
+  "val_rows": 1055,
+  "updates": 616,
+  "best_val_loss": 0.5126175489470857,
+  "history": [
+    {
+      "step": 100,
+      "epoch": 0,
+      "tag": "mid-epoch",
+      "val_loss": 0.6285762187993922
+    },
+    {
+      "step": 200,
+      "epoch": 0,
+      "tag": "mid-epoch",
+      "val_loss": 0.5414298467444018
+    },
+    {
+      "step": 300,
+      "epoch": 0,
+      "tag": "mid-epoch",
+      "val_loss": 0.5276305928896954
+    },
+    {
+      "step": 308,
+      "epoch": 1,
+      "tag": "end of epoch",
+      "val_loss": 0.5322931814250222
+    },
+    {
+      "step": 400,
+      "epoch": 1,
+      "tag": "mid-epoch",
+      "val_loss": 0.5283495017985032
+    },
+    {
+      "step": 500,
+      "epoch": 1,
+      "tag": "mid-epoch",
+      "val_loss": 0.5310323411254522
+    },
+    {
+      "step": 600,
+      "epoch": 1,
+      "tag": "mid-epoch",
+      "val_loss": 0.5167568483058875
+    },
+    {
+      "step": 616,
+      "epoch": 2,
+      "tag": "end of epoch",
+      "val_loss": 0.5126175489470857
+    }
+  ],
+  "seconds": 2537.0,
+  "resumed": false,
+  "peak_vram_gb": 5.13,
+  "device": "NVIDIA GeForce RTX 2060",
+  "trainable_params": 18464768
+}

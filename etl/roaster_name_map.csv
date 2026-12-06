@@ -1,0 +1,248 @@
+roaster_raw,roaster_conformed,decision,rule,note
+49th Parallel Coffee Roasters,49th Parallel Coffee Roasters,merge,conformed name,7 reviews; group: 49th Parallel Coffee Roasters (7) | 49th Parallel Roasters (1)
+49th Parallel Roasters,49th Parallel Coffee Roasters,merge,suffix,"suffix only; shares Burnaby, British Columbia with the conformed name; group: 49th Parallel Coffee Roasters (7) | 49th Parallel Roasters (1)"
+A&E Coffee & Tea,A&E Coffee & Tea,keep,none,kept: Nashua NH against A&E Roastery in Amherst NH; the names differ by more than a suffix
+A&E Roastery,A&E Roastery,keep,none,kept: Amherst NH against A&E Coffee & Tea in Nashua NH; the names differ by more than a suffix
+A&E Custom Coffee Roasters,A&E Custom Coffee Roasters,merge,conformed name,1 reviews; group: A&E Custom Coffee Roasters (1) | A&E Custom Coffee Roastery (1)
+A&E Custom Coffee Roastery,A&E Custom Coffee Roasters,merge,suffix,"suffix only; shares Amherst, New Hampshire with the conformed name; group: A&E Custom Coffee Roasters (1) | A&E Custom Coffee Roastery (1)"
+Alaska Coffee Roasting Company,Alaska Coffee Roasting Company,merge,conformed name,3 reviews; group: Alaska Coffee Roasting (2) | Alaska Coffee Roasting Company (3)
+Alaska Coffee Roasting,Alaska Coffee Roasting Company,merge,suffix,"suffix only; shares Fairbanks, Alaska with the conformed name; group: Alaska Coffee Roasting (2) | Alaska Coffee Roasting Company (3)"
+Allegro Coffee,Allegro Coffee,merge,conformed name,35 reviews; group: Allegro Coffee (35) | Allegro Coffee Roasters (18)
+Allegro Coffee Roasters,Allegro Coffee,merge,suffix,"suffix only; shares Berkeley, California with the conformed name; group: Allegro Coffee (35) | Allegro Coffee Roasters (18)"
+Alpen Sierra Coffee Roasters,Alpen Sierra Coffee Roasters,merge,conformed name,5 reviews; group: Alpen Sierra (2) | Alpen Sierra Coffee (4) | Alpen Sierra Coffee Roasters (5)
+Alpen Sierra,Alpen Sierra Coffee Roasters,merge,suffix,"suffix only; different place (South Lake Tahoe, California against Lake Tahoe, California), merged because the name is distinctive; group: Alpen Sierra (2) | Alpen Sierra Coffee (4) | Alpen Sierra Coffee Roasters (5)"
+Alpen Sierra Coffee,Alpen Sierra Coffee Roasters,merge,suffix,"suffix only; different place (South Lake Tahoe, California against Lake Tahoe, California), merged because the name is distinctive; group: Alpen Sierra (2) | Alpen Sierra Coffee (4) | Alpen Sierra Coffee Roasters (5)"
+Apres Coffee,Apres Coffee,merge,conformed name,6 reviews; group: Apres Coffee (6) | Après Coffee (1)
+Après Coffee,Apres Coffee,merge,accent,1 reviews; group: Apres Coffee (6) | Après Coffee (1)
+A'Roma Roasters,A'Roma Roasters,keep,none,"kept: Santa Rosa CA; Aroma Coffee Roasters is in Hoboken NJ, a different business"
+Aroma Coffee Roasters,Aroma Coffee Roasters,keep,none,"kept: Hoboken NJ; A'Roma Roasters is in Santa Rosa CA, a different business"
+Atomic Cafe Coffee Roasters,Atomic Cafe Coffee Roasters,merge,conformed name,27 reviews; group: Atomic Cafe Coffee Roasters (27) | Atomic Coffee Roasters (4)
+Atomic Coffee Roasters,Atomic Cafe Coffee Roasters,merge,suffix,"suffix only; shares Salem, Massachusetts with the conformed name; group: Atomic Cafe Coffee Roasters (27) | Atomic Coffee Roasters (4)"
+Backroads Coffee & Tea,Backroads Coffee & Tea,merge,conformed name,1 reviews; group: Backroads Coffee & Tea (1) | Backroads Coffee and Tea (1)
+Backroads Coffee and Tea,Backroads Coffee & Tea,merge,ampersand,1 reviews; group: Backroads Coffee & Tea (1) | Backroads Coffee and Tea (1)
+Badbeard's Microroastery,Badbeard's Microroastery,merge,conformed name,6 reviews; group: Badbeard's Microroastery (6) | Badbeard’s Microroastery (2)
+Badbeard’s Microroastery,Badbeard's Microroastery,merge,apostrophe,2 reviews; group: Badbeard's Microroastery (6) | Badbeard’s Microroastery (2)
+Barrington Coffee Roasting Co.,Barrington Coffee Roasting Co.,merge,conformed name,52 reviews; group: Barrington Coffee Roasting (20) | Barrington Coffee Roasting Co. (52)
+Barrington Coffee Roasting,Barrington Coffee Roasting Co.,merge,suffix,"suffix only; shares Lee, Massachusetts with the conformed name; group: Barrington Coffee Roasting (20) | Barrington Coffee Roasting Co. (52)"
+Battlecreek Coffee,Battlecreek Coffee,merge,conformed name,1 reviews; group: Battlecreek Coffee (1) | Battlecreek Coffee Roasters (1)
+Battlecreek Coffee Roasters,Battlecreek Coffee,merge,suffix,"suffix only; shares Battle Creek, Michigan with the conformed name; group: Battlecreek Coffee (1) | Battlecreek Coffee Roasters (1)"
+BeanFruit Coffee Co.,BeanFruit Coffee Co.,merge,conformed name,19 reviews; group: BeanFruit Coffee Co. (19) | Beanfruit Coffee Co. (1)
+Beanfruit Coffee Co.,BeanFruit Coffee Co.,merge,case,1 reviews; group: BeanFruit Coffee Co. (19) | Beanfruit Coffee Co. (1)
+Black Coffee in Black Jar,Black Coffee in Black Jar,merge,conformed name,5 reviews; group: Black Coffee In Black Jar (4) | Black Coffee in Black Jar (5)
+Black Coffee In Black Jar,Black Coffee in Black Jar,merge,case,4 reviews; group: Black Coffee In Black Jar (4) | Black Coffee in Black Jar (5)
+Café Britt,Café Britt,merge,conformed name,4 reviews; group: Cafe Britt (1) | Café Britt (4)
+Cafe Britt,Café Britt,merge,accent,1 reviews; group: Cafe Britt (1) | Café Britt (4)
+Cafe Campesino,Cafe Campesino,merge,conformed name,2 reviews; group: Cafe Campesino (2) | Café Campesino (1)
+Café Campesino,Cafe Campesino,merge,accent,1 reviews; group: Cafe Campesino (2) | Café Campesino (1)
+Cafe de Impression,Cafe de Impression,merge,conformed name,3 reviews; group: Cafe de Impression (3) | Café de Impression (1)
+Café de Impression,Cafe de Impression,merge,accent,1 reviews; group: Cafe de Impression (3) | Café de Impression (1)
+Café Del Mundo,Café Del Mundo,merge,conformed name,2 reviews; group: Cafe Del Mundo (2) | Café Del Mundo (2) | Café del Mundo (2)
+Cafe Del Mundo,Café Del Mundo,merge,accent,2 reviews; group: Cafe Del Mundo (2) | Café Del Mundo (2) | Café del Mundo (2)
+Café del Mundo,Café Del Mundo,merge,case,2 reviews; group: Cafe Del Mundo (2) | Café Del Mundo (2) | Café del Mundo (2)
+Cafe Excellence,Cafe Excellence,merge,conformed name,7 reviews; group: Cafe Excellence (7) | Café Excellence (2)
+Café Excellence,Cafe Excellence,merge,accent,2 reviews; group: Cafe Excellence (7) | Café Excellence (2)
+Cafe Grumpy,Cafe Grumpy,merge,conformed name,23 reviews; group: Cafe Grumpy (23) | Café Grumpy (3)
+Café Grumpy,Cafe Grumpy,merge,accent,3 reviews; group: Cafe Grumpy (23) | Café Grumpy (3)
+Café Moto,Café Moto,merge,conformed name,3 reviews; group: Cafe Moto (2) | Café Moto (3)
+Cafe Moto,Café Moto,merge,accent,2 reviews; group: Cafe Moto (2) | Café Moto (3)
+Café Mystique Coffee,Café Mystique Coffee,merge,conformed name,2 reviews; group: Café Mystique (1) | Café Mystique Coffee (2)
+Café Mystique,Café Mystique Coffee,merge,suffix,"suffix only; shares Montreal, Quebec with the conformed name; group: Café Mystique (1) | Café Mystique Coffee (2)"
+Café P11,Café P11,merge,conformed name,1 reviews; group: Cafe P11 (1) | Café P11 (1)
+Cafe P11,Café P11,merge,accent,1 reviews; group: Cafe P11 (1) | Café P11 (1)
+Café Rey,Café Rey,merge,conformed name,1 reviews; group: Cafe Rey (1) | Café Rey (1)
+Cafe Rey,Café Rey,merge,accent,1 reviews; group: Cafe Rey (1) | Café Rey (1)
+Café Society Coffee,Café Society Coffee,merge,conformed name,2 reviews; group: Café Society (1) | Café Society Coffee (2)
+Café Society,Café Society Coffee,merge,suffix,"suffix only; shares Dallas, Texas with the conformed name; group: Café Society (1) | Café Society Coffee (2)"
+Cafe Valverde,Cafe Valverde,merge,conformed name,2 reviews; group: Cafe Valverde (2) | Cafe Valverde Coffee Roasters (2)
+Cafe Valverde Coffee Roasters,Cafe Valverde,merge,suffix,"suffix only; shares West Newbury, Massachusetts with the conformed name; group: Cafe Valverde (2) | Cafe Valverde Coffee Roasters (2)"
+Capricorn Coffees,Capricorn Coffees,merge,conformed name,4 reviews; group: Capricorn Coffee (2) | Capricorn Coffees (4)
+Capricorn Coffee,Capricorn Coffees,merge,suffix,"suffix only; shares San Francisco, California with the conformed name; group: Capricorn Coffee (2) | Capricorn Coffees (4)"
+Coffee By Design,Coffee By Design,merge,conformed name,12 reviews; group: Coffee By Design (12) | Coffee by Design (5)
+Coffee by Design,Coffee By Design,merge,case,5 reviews; group: Coffee By Design (12) | Coffee by Design (5)
+Coffeemaria,Coffeemaria,merge,conformed name,7 reviews; group: CoffeeMaria (3) | Coffeemaria (7)
+CoffeeMaria,Coffeemaria,merge,case,3 reviews; group: CoffeeMaria (3) | Coffeemaria (7)
+Compelling & Rich,Compelling & Rich,merge,conformed name,4 reviews; group: Compelling & Rich (4) | Compelling & Rich Coffee (2)
+Compelling & Rich Coffee,Compelling & Rich,merge,suffix,"suffix only; shares Beverly Hills, California with the conformed name; group: Compelling & Rich (4) | Compelling & Rich Coffee (2)"
+Conscious Coffee,Conscious Coffee,merge,conformed name,8 reviews; group: Conscious Coffee (8) | Conscious Coffees (1)
+Conscious Coffees,Conscious Coffee,merge,suffix,"suffix only; shares Boulder, Colorado with the conformed name; group: Conscious Coffee (8) | Conscious Coffees (1)"
+Corvus Coffee Roasters,Corvus Coffee Roasters,merge,conformed name,17 reviews; group: Corvus Coffee (1) | Corvus Coffee Roasters (17)
+Corvus Coffee,Corvus Coffee Roasters,merge,suffix,"suffix only; shares Denver, Colorado with the conformed name; group: Corvus Coffee (1) | Corvus Coffee Roasters (17)"
+Counter Culture Coffee,Counter Culture Coffee,merge,conformed name,44 reviews; group: Counter Culture Coffee (44) | Counter Culture Coffee Roasters (3)
+Counter Culture Coffee Roasters,Counter Culture Coffee,merge,suffix,"suffix only; shares Durham, North Carolina with the conformed name; group: Counter Culture Coffee (44) | Counter Culture Coffee Roasters (3)"
+Crimson Cup Coffee & Tea,Crimson Cup Coffee & Tea,merge,conformed name,3 reviews; group: Crimson Cup Coffee & Tea (3) | Crimson Cup Coffee and Tea (2)
+Crimson Cup Coffee and Tea,Crimson Cup Coffee & Tea,merge,ampersand,2 reviews; group: Crimson Cup Coffee & Tea (3) | Crimson Cup Coffee and Tea (2)
+The Curve Coffee Roasting Co.,The Curve Coffee Roasting Co.,merge,conformed name,6 reviews; group: The Curve Coffee Roasting (1) | The Curve Coffee Roasting Co. (6)
+The Curve Coffee Roasting,The Curve Coffee Roasting Co.,merge,suffix,suffix only; shares Taichung with the conformed name; group: The Curve Coffee Roasting (1) | The Curve Coffee Roasting Co. (6)
+D&M Coffee,D&M Coffee,merge,conformed name,2 reviews; group: D & M Coffee (1) | D&M Coffee (2)
+D & M Coffee,D&M Coffee,merge,ampersand,1 reviews; group: D & M Coffee (1) | D&M Coffee (2)
+Desolate Cafe,Desolate Cafe,merge,conformed name,7 reviews; group: Desolate Cafe (7) | Desolate Café (3)
+Desolate Café,Desolate Cafe,merge,accent,3 reviews; group: Desolate Cafe (7) | Desolate Café (3)
+Diedrich Coffee,Diedrich Coffee,merge,conformed name,12 reviews; group: Diedrich Coffee (12) | Diedrich Coffee Roasters (1)
+Diedrich Coffee Roasters,Diedrich Coffee,merge,suffix,"suffix only; shares Irvine, California with the conformed name; group: Diedrich Coffee (12) | Diedrich Coffee Roasters (1)"
+DOMA Coffee Roasting Company,DOMA Coffee Roasting Company,merge,conformed name,7 reviews; group: DOMA Coffee Roasting Company (7) | Doma Coffee Roasting Company (2)
+Doma Coffee Roasting Company,DOMA Coffee Roasting Company,merge,case,2 reviews; group: DOMA Coffee Roasting Company (7) | Doma Coffee Roasting Company (2)
+Duluth Coffee Company,Duluth Coffee Company,merge,conformed name,3 reviews; group: Duluth Coffee (1) | Duluth Coffee Company (3)
+Duluth Coffee,Duluth Coffee Company,merge,suffix,"suffix only; shares Duluth, Minnesota with the conformed name; group: Duluth Coffee (1) | Duluth Coffee Company (3)"
+Durango Coffee Company,Durango Coffee Company,merge,conformed name,26 reviews; group: Durango Coffee (1) | Durango Coffee Company (26)
+Durango Coffee,Durango Coffee Company,merge,suffix,"suffix only; shares Durango, Colorado with the conformed name; group: Durango Coffee (1) | Durango Coffee Company (26)"
+El Gran Cafe,El Gran Cafe,merge,conformed name,21 reviews; group: El Gran Cafe (21) | El Gran Café (8)
+El Gran Café,El Gran Cafe,merge,accent,8 reviews; group: El Gran Cafe (21) | El Gran Café (8)
+Equator Coffee Roasters,Equator Coffee Roasters,keep,none,"kept: Almonte, Canada; the Equator Coffees names are San Rafael CA, a different business"
+Equator Coffees & Teas,Equator Coffees & Teas,merge,conformed name,26 reviews; group: Equator Coffee Roasters (1) | Equator Coffees (15) | Equator Coffees & Teas (26) | Equator Coffees and Teas (1)
+Equator Coffees,Equator Coffees & Teas,merge,suffix,"suffix only; shares San Rafael, California with the conformed name; group: Equator Coffee Roasters (1) | Equator Coffees (15) | Equator Coffees & Teas (26) | Equator Coffees and Teas (1)"
+Equator Coffees and Teas,Equator Coffees & Teas,merge,ampersand,1 reviews; group: Equator Coffee Roasters (1) | Equator Coffees (15) | Equator Coffees & Teas (26) | Equator Coffees and Teas (1)
+Euphora Coffee,Euphora Coffee,merge,conformed name,12 reviews; group: Euphora (1) | Euphora Coffee (12)
+Euphora,Euphora Coffee,merge,suffix,suffix only; shares Taipei with the conformed name; group: Euphora (1) | Euphora Coffee (12)
+Evie's Cafe,Evie's Cafe,merge,conformed name,8 reviews; group: Evie's Cafe (8) | Evie’s Cafe (1)
+Evie’s Cafe,Evie's Cafe,merge,apostrophe,1 reviews; group: Evie's Cafe (8) | Evie’s Cafe (1)
+Fieldheads Coffee,Fieldheads Coffee,merge,conformed name,6 reviews; group: Fieldheads Coffee (6) | Fieldheads Coffee Roasting (1)
+Fieldheads Coffee Roasting,Fieldheads Coffee,merge,suffix,"suffix only; shares Bigfork, Montana with the conformed name; group: Fieldheads Coffee (6) | Fieldheads Coffee Roasting (1)"
+First Colony Coffee & Tea,First Colony Coffee & Tea,merge,conformed name,3 reviews; group: First Colony Coffee & Tea (3) | First Colony Coffee & Teas (1)
+First Colony Coffee & Teas,First Colony Coffee & Tea,merge,suffix,"suffix only; shares Norfolk, Virginia with the conformed name; group: First Colony Coffee & Tea (3) | First Colony Coffee & Teas (1)"
+Fumi Coffee,Fumi Coffee,merge,conformed name,5 reviews; group: Fumi Coffee (5) | Fumi Coffee Company (3)
+Fumi Coffee Company,Fumi Coffee,merge,suffix,suffix only; shares Hsinchu with the conformed name; group: Fumi Coffee (5) | Fumi Coffee Company (3)
+Giv COFFEE,Giv COFFEE,merge,conformed name,6 reviews; group: Giv COFFEE (6) | Giv Coffee (3)
+Giv Coffee,Giv COFFEE,merge,case,3 reviews; group: Giv COFFEE (6) | Giv Coffee (3)
+"Good Chance Biotechnology, Ltd.","Good Chance Biotechnology, Ltd.",merge,conformed name,"4 reviews; group: Good Chance Biotechnology (1) | Good Chance Biotechnology, Ltd. (4)"
+Good Chance Biotechnology,"Good Chance Biotechnology, Ltd.",merge,suffix,"suffix only; shares Taichung City with the conformed name; group: Good Chance Biotechnology (1) | Good Chance Biotechnology, Ltd. (4)"
+Green Mountain Coffee,Green Mountain Coffee,merge,conformed name,175 reviews; group: Green Mountain Coffee (175) | Green Mountain Coffee Roasters (11)
+Green Mountain Coffee Roasters,Green Mountain Coffee,merge,suffix,"suffix only; shares Waterbury, Vermont with the conformed name; group: Green Mountain Coffee (175) | Green Mountain Coffee Roasters (11)"
+Greyfriar's Coffee and Tea,Greyfriar's Coffee and Tea,merge,conformed name,2 reviews; group: Greyfriar's Coffee & Tea (1) | Greyfriar's Coffee and Tea (2)
+Greyfriar's Coffee & Tea,Greyfriar's Coffee and Tea,merge,ampersand,1 reviews; group: Greyfriar's Coffee & Tea (1) | Greyfriar's Coffee and Tea (2)
+Heritage Coffee,Heritage Coffee,merge,conformed name,3 reviews; group: Heritage Coffee (3) | Heritage Coffee Company (3)
+Heritage Coffee Company,Heritage Coffee,merge,suffix,"suffix only; shares Juneau, Alaska with the conformed name; group: Heritage Coffee (3) | Heritage Coffee Company (3)"
+Hevla Coffee Company,Hevla Coffee Company,merge,conformed name,3 reviews; group: Hevla Coffee (2) | Hevla Coffee Company (3)
+Hevla Coffee,Hevla Coffee Company,merge,suffix,"suffix only; shares Endicott, New York with the conformed name; group: Hevla Coffee (2) | Hevla Coffee Company (3)"
+Hills Bros.,Hills Bros.,merge,conformed name,2 reviews; group: Hill's Bros. Coffee (1) | Hills Bros. (2)
+Hill's Bros. Coffee,Hills Bros.,merge,suffix,"suffix only; different place (San Francisco, California against Sara Lee Coffee & Tea, New York), merged because the name is distinctive; group: Hill's Bros. Coffee (1) | Hills Bros. (2)"
+Huzaza Café,Huzaza Café,merge,conformed name,1 reviews; group: Huzaza Cafe (1) | Huzaza Café (1)
+Huzaza Cafe,Huzaza Café,merge,accent,1 reviews; group: Huzaza Cafe (1) | Huzaza Café (1)
+Illy Caffè,Illy Caffè,merge,conformed name,1 reviews; group: Illy Caffe (1) | Illy Caffè (1)
+Illy Caffe,Illy Caffè,merge,accent,1 reviews; group: Illy Caffe (1) | Illy Caffè (1)
+Intelligentsia Coffee,Intelligentsia Coffee,merge,conformed name,25 reviews; group: Intelligentsia Coffee (25) | Intelligentsia Coffee Roasters (17)
+Intelligentsia Coffee Roasters,Intelligentsia Coffee,merge,suffix,"suffix only; shares Chicago, Illinois with the conformed name; group: Intelligentsia Coffee (25) | Intelligentsia Coffee Roasters (17)"
+J. Martinez & Co.,J. Martinez & Co.,merge,conformed name,1 reviews; group: J. Martinez & Co. (1) | J. Martinez & Company (1)
+J. Martinez & Company,J. Martinez & Co.,merge,suffix,"suffix only; shares Atlanta, Georgia with the conformed name; group: J. Martinez & Co. (1) | J. Martinez & Company (1)"
+JBC Coffee Roasters,JBC Coffee Roasters,merge,conformed name,325 reviews; group: JBC (1) | JBC Coffee Roasters (325)
+JBC,JBC Coffee Roasters,merge,suffix,"suffix only; shares Madison, Wisconsin with the conformed name; group: JBC (1) | JBC Coffee Roasters (325)"
+Joe Van Gogh,Joe Van Gogh,merge,conformed name,4 reviews; group: Joe Van Gogh (4) | Joe Van Gogh Coffee (2)
+Joe Van Gogh Coffee,Joe Van Gogh,merge,suffix,"suffix only; shares Hillsborough, North Carolina with the conformed name; group: Joe Van Gogh (4) | Joe Van Gogh Coffee (2)"
+Josuma Coffee,Josuma Coffee,merge,conformed name,3 reviews; group: Josuma Coffee (3) | Josuma Coffee Company (1)
+Josuma Coffee Company,Josuma Coffee,merge,suffix,"suffix only; shares Menlo Park, California with the conformed name; group: Josuma Coffee (3) | Josuma Coffee Company (1)"
+Kakalove Cafe,Kakalove Cafe,merge,conformed name,186 reviews; group: Kakalove Cafe (186) | Kakalove Café (2)
+Kakalove Café,Kakalove Cafe,merge,accent,2 reviews; group: Kakalove Cafe (186) | Kakalove Café (2)
+Kaldi's Coffee Roasting,Kaldi's Coffee Roasting,merge,conformed name,7 reviews; group: Kaldi's Coffee (2) | Kaldi's Coffee Roasting (7)
+Kaldi's Coffee,Kaldi's Coffee Roasting,merge,suffix,"suffix only; shares St, Missouri with the conformed name; group: Kaldi's Coffee (2) | Kaldi's Coffee Roasting (7)"
+Kauai Coffee Company,Kauai Coffee Company,merge,conformed name,5 reviews; group: Kauai Coffee (1) | Kauai Coffee Company (5)
+Kauai Coffee,Kauai Coffee Company,merge,suffix,"suffix only; shares Eleele, Hawaii with the conformed name; group: Kauai Coffee (1) | Kauai Coffee Company (5)"
+Kean Coffee,Kean Coffee,merge,conformed name,22 reviews; group: Kean Coffee (22) | Kéan Coffee (1)
+Kéan Coffee,Kean Coffee,merge,accent,1 reviews; group: Kean Coffee (22) | Kéan Coffee (1)
+Las Chicas Del Café,Las Chicas Del Café,merge,conformed name,5 reviews; group: Las Chicas Del Cafe (1) | Las Chicas Del Café (5) | Las Chicas del Cafe (1)
+Las Chicas Del Cafe,Las Chicas Del Café,merge,accent,1 reviews; group: Las Chicas Del Cafe (1) | Las Chicas Del Café (5) | Las Chicas del Cafe (1)
+Las Chicas del Cafe,Las Chicas Del Café,merge,case+accent,1 reviews; group: Las Chicas Del Cafe (1) | Las Chicas Del Café (5) | Las Chicas del Cafe (1)
+Marcheur Roaster,Marcheur Roaster,merge,conformed name,2 reviews; group: Marcheur Roaster (2) | Marcheur Roastery (1)
+Marcheur Roastery,Marcheur Roaster,merge,suffix,suffix only; shares Taipei City with the conformed name; group: Marcheur Roaster (2) | Marcheur Roastery (1)
+Mellow Coffee,Mellow Coffee,keep,none,"kept: New Taipei against Mellow Coffee & Tea in Taipei; a common word and two cities, so not obvious"
+Mellow Coffee & Tea,Mellow Coffee & Tea,keep,none,"kept: Taipei against Mellow Coffee in New Taipei; a common word and two cities, so not obvious"
+Millstone Coffee,Millstone Coffee,merge,conformed name,4 reviews; group: Millstone (1) | Millstone Coffee (4) | Millstone Coffee Company (1) | Millstone Coffees (1)
+Millstone,Millstone Coffee,merge,suffix,"suffix only; shares Cincinnati, Ohio with the conformed name; group: Millstone (1) | Millstone Coffee (4) | Millstone Coffee Company (1) | Millstone Coffees (1)"
+Millstone Coffee Company,Millstone Coffee,merge,suffix,"suffix only; shares Cincinnati, Ohio with the conformed name; group: Millstone (1) | Millstone Coffee (4) | Millstone Coffee Company (1) | Millstone Coffees (1)"
+Millstone Coffees,Millstone Coffee,merge,suffix,"suffix only; shares Cincinnati, Ohio with the conformed name; group: Millstone (1) | Millstone Coffee (4) | Millstone Coffee Company (1) | Millstone Coffees (1)"
+Modern Times Coffee,Modern Times Coffee,merge,conformed name,8 reviews; group: Modern Times (2) | Modern Times Coffee (8)
+Modern Times,Modern Times Coffee,merge,suffix,"suffix only; shares San Diego, California with the conformed name; group: Modern Times (2) | Modern Times Coffee (8)"
+Nescafé,Nescafé,merge,conformed name,5 reviews; group: Nescafe (1) | Nescafé (5)
+Nescafe,Nescafé,merge,accent,1 reviews; group: Nescafe (1) | Nescafé (5)
+Noble Coffee Roasting,Noble Coffee Roasting,merge,conformed name,5 reviews; group: Noble Coffee (1) | Noble Coffee Roasting (5)
+Noble Coffee,Noble Coffee Roasting,merge,suffix,"suffix only; shares Ashland, Oregon with the conformed name; group: Noble Coffee (1) | Noble Coffee Roasting (5)"
+North Pole Coffee Roasters,North Pole Coffee Roasters,merge,conformed name,2 reviews; group: North Pole Coffee Roasters (2) | North Pole Coffee Roasting (1)
+North Pole Coffee Roasting,North Pole Coffee Roasters,merge,suffix,"suffix only; shares North Pole, Alaska with the conformed name; group: North Pole Coffee Roasters (2) | North Pole Coffee Roasting (1)"
+Novo Coffee,Novo Coffee,merge,conformed name,10 reviews; group: Novo Coffee (10) | Novo Coffee Roasters (1)
+Novo Coffee Roasters,Novo Coffee,merge,suffix,"suffix only; shares Denver, Colorado with the conformed name; group: Novo Coffee (10) | Novo Coffee Roasters (1)"
+Olympia Coffee Roasting,Olympia Coffee Roasting,merge,conformed name,21 reviews; group: Olympia Coffee (1) | Olympia Coffee Roasting (21) | Olympia Coffee Roasting Co. (1)
+Olympia Coffee,Olympia Coffee Roasting,merge,suffix,"suffix only; shares Olympia, Washington with the conformed name; group: Olympia Coffee (1) | Olympia Coffee Roasting (21) | Olympia Coffee Roasting Co. (1)"
+Olympia Coffee Roasting Co.,Olympia Coffee Roasting,merge,suffix,"suffix only; shares Olympia, Washington with the conformed name; group: Olympia Coffee (1) | Olympia Coffee Roasting (21) | Olympia Coffee Roasting Co. (1)"
+Organic Coffee Company,Organic Coffee Company,keep,none,kept: a generic name used by more than one business (Boulder CO and San Leandro CA)
+The Organic Coffee Co.,The Organic Coffee Co.,keep,none,kept: a generic name used by more than one business (Boulder CO and San Leandro CA)
+The Organic Coffee Company,The Organic Coffee Company,keep,none,kept: a generic name used by more than one business (Boulder CO and San Leandro CA)
+P&F Coffee,P&F Coffee,merge,conformed name,3 reviews; group: P & F Coffee (1) | P&F Coffee (3)
+P & F Coffee,P&F Coffee,merge,ampersand,1 reviews; group: P & F Coffee (1) | P&F Coffee (3)
+Paradise Roasters,Paradise Roasters,merge,conformed name,289 reviews; group: Paradise Coffee Roasters (1) | Paradise Roasters (289)
+Paradise Coffee Roasters,Paradise Roasters,merge,suffix,"suffix only; shares Ramsey, Minnesota with the conformed name; group: Paradise Coffee Roasters (1) | Paradise Roasters (289)"
+Peerless Coffee,Peerless Coffee,merge,conformed name,1 reviews; group: Peerless Coffee (1) | Peerless Coffee and Tea (1)
+Peerless Coffee and Tea,Peerless Coffee,merge,suffix,"suffix only; shares Oakland, California with the conformed name; group: Peerless Coffee (1) | Peerless Coffee and Tea (1)"
+Peet's Coffee & Tea,Peet's Coffee & Tea,merge,conformed name,20 reviews; group: Peet's Coffee (4) | Peet's Coffee & Tea (20) | Peet's Coffee and Tea (2)
+Peet's Coffee,Peet's Coffee & Tea,merge,suffix,"suffix only; shares Berkeley, California with the conformed name; group: Peet's Coffee (4) | Peet's Coffee & Tea (20) | Peet's Coffee and Tea (2)"
+Peet's Coffee and Tea,Peet's Coffee & Tea,merge,ampersand,2 reviews; group: Peet's Coffee (4) | Peet's Coffee & Tea (20) | Peet's Coffee and Tea (2)
+Per'la Specialty Roasters,Per'la Specialty Roasters,merge,conformed name,5 reviews; group: Per'la Specialty Roasters (5) | Per’la Specialty Roasters (1)
+Per’la Specialty Roasters,Per'la Specialty Roasters,merge,apostrophe,1 reviews; group: Per'la Specialty Roasters (5) | Per’la Specialty Roasters (1)
+Press Coffee,Press Coffee,merge,conformed name,4 reviews; group: Press Coffee (4) | Press Coffee Roasters (1)
+Press Coffee Roasters,Press Coffee,merge,suffix,"suffix only; shares Phoenix, Arizona with the conformed name; group: Press Coffee (4) | Press Coffee Roasters (1)"
+PT's Coffee Roasting Co.,PT's Coffee Roasting Co.,merge,conformed name,124 reviews; group: PT's Coffee Roasting (8) | PT's Coffee Roasting Co. (124) | PT’s Coffee Roasting Co. (1)
+PT's Coffee Roasting,PT's Coffee Roasting Co.,merge,suffix,"suffix only; shares Topeka, Kansas with the conformed name; group: PT's Coffee Roasting (8) | PT's Coffee Roasting Co. (124) | PT’s Coffee Roasting Co. (1)"
+PT’s Coffee Roasting Co.,PT's Coffee Roasting Co.,merge,apostrophe,1 reviews; group: PT's Coffee Roasting (8) | PT's Coffee Roasting Co. (124) | PT’s Coffee Roasting Co. (1)
+RamsHead Coffee Roasters,RamsHead Coffee Roasters,merge,conformed name,40 reviews; group: RamsHead Coffee Roasters (40) | Ramshead Coffee Roasters (2)
+Ramshead Coffee Roasters,RamsHead Coffee Roasters,merge,case,2 reviews; group: RamsHead Coffee Roasters (40) | Ramshead Coffee Roasters (2)
+Roadmap CoffeeWorks,Roadmap CoffeeWorks,merge,conformed name,19 reviews; group: Roadmap CoffeeWorks (19) | Roadmap Coffeeworks (2)
+Roadmap Coffeeworks,Roadmap CoffeeWorks,merge,case,2 reviews; group: Roadmap CoffeeWorks (19) | Roadmap Coffeeworks (2)
+Roytawan,Roytawan,merge,conformed name,1 reviews; group: Roytawan (1) | Roytawan Coffee Roaster (1)
+Roytawan Coffee Roaster,Roytawan,merge,suffix,"suffix only; different place (Bangkok against Chanthaburi), merged because the name is distinctive; group: Roytawan (1) | Roytawan Coffee Roaster (1)"
+Rusty's Hawaiian Coffee,Rusty's Hawaiian Coffee,merge,conformed name,11 reviews; group: Rusty's Hawaiian (5) | Rusty's Hawaiian Coffee (11) | Rusty’s Hawaiian (1)
+Rusty's Hawaiian,Rusty's Hawaiian Coffee,merge,suffix,"suffix only; shares Pahala, Hawaii with the conformed name; group: Rusty's Hawaiian (5) | Rusty's Hawaiian Coffee (11) | Rusty’s Hawaiian (1)"
+Rusty’s Hawaiian,Rusty's Hawaiian Coffee,merge,suffix,"suffix only; shares Pahala, Hawaii with the conformed name; group: Rusty's Hawaiian (5) | Rusty's Hawaiian Coffee (11) | Rusty’s Hawaiian (1)"
+Sacred Grounds Organic Coffee,Sacred Grounds Organic Coffee,merge,conformed name,1 reviews; group: Sacred Grounds Organic Coffee (1) | Sacred Grounds Organic Coffee Roasters (1)
+Sacred Grounds Organic Coffee Roasters,Sacred Grounds Organic Coffee,merge,suffix,"suffix only; shares Arcata, California with the conformed name; group: Sacred Grounds Organic Coffee (1) | Sacred Grounds Organic Coffee Roasters (1)"
+Salt Spring Coffee,Salt Spring Coffee,merge,conformed name,1 reviews; group: Salt Spring Coffee (1) | Salt Spring Roasting Company (1)
+Salt Spring Roasting Company,Salt Spring Coffee,merge,suffix,"suffix only; shares Salt Spring Island, British Columbia with the conformed name; group: Salt Spring Coffee (1) | Salt Spring Roasting Company (1)"
+San Francisco Bay Coffee,San Francisco Bay Coffee,merge,conformed name,15 reviews; group: San Francisco Bay Coffee (15) | San Francisco Bay Coffee Company (1)
+San Francisco Bay Coffee Company,San Francisco Bay Coffee,merge,suffix,"suffix only; shares Lincoln, California with the conformed name; group: San Francisco Bay Coffee (15) | San Francisco Bay Coffee Company (1)"
+San Rafael,San Rafael,keep,none,kept: a Guatemala producer; San Rafael Coffee is in Carson City NV
+San Rafael Coffee,San Rafael Coffee,keep,none,kept: Carson City NV; San Rafael is a Guatemala producer
+Santa Cruz Coffee Company,Santa Cruz Coffee Company,merge,conformed name,2 reviews; group: Santa Cruz Coffee Company (2) | Santa Cruz Coffee Roasting (1)
+Santa Cruz Coffee Roasting,Santa Cruz Coffee Company,merge,suffix,"suffix only; shares Watsonville, California with the conformed name; group: Santa Cruz Coffee Company (2) | Santa Cruz Coffee Roasting (1)"
+Sara Lee Coffee & Tea,Sara Lee Coffee & Tea,merge,conformed name,1 reviews; group: Sara Lee Coffee & Tea (1) | Sara Lee Coffee and Tea (1)
+Sara Lee Coffee and Tea,Sara Lee Coffee & Tea,merge,ampersand,1 reviews; group: Sara Lee Coffee & Tea (1) | Sara Lee Coffee and Tea (1)
+Simon Hsieh's Aroma Roast Coffees,Simon Hsieh's Aroma Roast Coffees,merge,conformed name,50 reviews; group: Simon Hsieh Aroma Roast Coffees (11) | Simon Hsieh's Aroma Roast Coffees (50) | Simon Hsieh’s Aroma Roast Coffees (7)
+Simon Hsieh’s Aroma Roast Coffees,Simon Hsieh's Aroma Roast Coffees,merge,apostrophe,7 reviews; group: Simon Hsieh Aroma Roast Coffees (11) | Simon Hsieh's Aroma Roast Coffees (50) | Simon Hsieh’s Aroma Roast Coffees (7)
+Simon Hsieh Aroma Roast Coffees,Simon Hsieh's Aroma Roast Coffees,merge,apostrophe,"11 reviews; possessive 's missing; shares Taoyuan with the conformed name; group: Simon Hsieh Aroma Roast Coffees (11) | Simon Hsieh's Aroma Roast Coffees (50) | Simon Hsieh’s Aroma Roast Coffees (7)"
+Small Eyes Cafe,Small Eyes Cafe,merge,conformed name,20 reviews; group: Small Eyes Cafe (20) | Small Eyes Café (1)
+Small Eyes Café,Small Eyes Cafe,merge,accent,1 reviews; group: Small Eyes Cafe (20) | Small Eyes Café (1)
+SOT Coffee Roaster,SOT Coffee Roaster,merge,conformed name,5 reviews; group: SOT Coffee Roaster (5) | SÖT Coffee Roaster (1)
+SÖT Coffee Roaster,SOT Coffee Roaster,merge,accent,1 reviews; group: SOT Coffee Roaster (5) | SÖT Coffee Roaster (1)
+Spyhouse Coffee Roasters,Spyhouse Coffee Roasters,merge,conformed name,3 reviews; group: Spyhouse Coffee Roasters (3) | Spyhouse Coffee Roasting (2)
+Spyhouse Coffee Roasting,Spyhouse Coffee Roasters,merge,suffix,"suffix only; shares Minneapolis, Minnesota with the conformed name; group: Spyhouse Coffee Roasters (3) | Spyhouse Coffee Roasting (2)"
+Starbucks Coffee,Starbucks Coffee,merge,conformed name,51 reviews; group: Starbucks (5) | Starbucks Coffee (51)
+Starbucks,Starbucks Coffee,merge,suffix,"suffix only; shares Seattle, Washington with the conformed name; group: Starbucks (5) | Starbucks Coffee (51)"
+Steady State Roasting Company,Steady State Roasting Company,merge,conformed name,5 reviews; group: Steady State Roasting (2) | Steady State Roasting Company (5)
+Steady State Roasting,Steady State Roasting Company,merge,suffix,"suffix only; shares Carlsbad, California with the conformed name; group: Steady State Roasting (2) | Steady State Roasting Company (5)"
+The Supreme Bean,The Supreme Bean,merge,conformed name,12 reviews; group: Supreme Bean Coffee Roasters (11) | The Supreme Bean (12)
+Supreme Bean Coffee Roasters,The Supreme Bean,merge,suffix,"suffix only; shares North Hollywood, California with the conformed name; group: Supreme Bean Coffee Roasters (11) | The Supreme Bean (12)"
+Taster's Coffee,Taster's Coffee,merge,conformed name,6 reviews; group: Taster's Coffee (6) | Taster’s Coffee (2)
+Taster’s Coffee,Taster's Coffee,merge,apostrophe,2 reviews; group: Taster's Coffee (6) | Taster’s Coffee (2)
+Temple Coffee and Tea,Temple Coffee and Tea,merge,conformed name,104 reviews; group: Temple Coffee (11) | Temple Coffee Roasters (42) | Temple Coffee and Tea (104)
+Temple Coffee,Temple Coffee and Tea,merge,suffix,"suffix only; shares Sacramento, California with the conformed name; group: Temple Coffee (11) | Temple Coffee Roasters (42) | Temple Coffee and Tea (104)"
+Temple Coffee Roasters,Temple Coffee and Tea,merge,suffix,"suffix only; shares Sacramento, California with the conformed name; group: Temple Coffee (11) | Temple Coffee Roasters (42) | Temple Coffee and Tea (104)"
+Thanksgiving Coffee,Thanksgiving Coffee,merge,conformed name,34 reviews; group: Thanksgiving Coffee (34) | Thanksgiving Coffee Company (7)
+Thanksgiving Coffee Company,Thanksgiving Coffee,merge,suffix,"suffix only; shares Fort Bragg, California with the conformed name; group: Thanksgiving Coffee (34) | Thanksgiving Coffee Company (7)"
+Tony's Coffees & Teas,Tony's Coffees & Teas,merge,conformed name,10 reviews; group: Tony's Coffee (2) | Tony's Coffees & Teas (10) | Tony's Coffees and Teas (3)
+Tony's Coffee,Tony's Coffees & Teas,merge,suffix,"suffix only; shares Bellingham, Washington with the conformed name; group: Tony's Coffee (2) | Tony's Coffees & Teas (10) | Tony's Coffees and Teas (3)"
+Tony's Coffees and Teas,Tony's Coffees & Teas,merge,ampersand,3 reviews; group: Tony's Coffee (2) | Tony's Coffees & Teas (10) | Tony's Coffees and Teas (3)
+Topeca Coffee Roasters,Topeca Coffee Roasters,merge,conformed name,24 reviews; group: Topeca Coffee (2) | Topeca Coffee Roasters (24) | Topéca Coffee Roasters (1)
+Topeca Coffee,Topeca Coffee Roasters,merge,suffix,"suffix only; shares Tulsa, Oklahoma with the conformed name; group: Topeca Coffee (2) | Topeca Coffee Roasters (24) | Topéca Coffee Roasters (1)"
+Topéca Coffee Roasters,Topeca Coffee Roasters,merge,accent,1 reviews; group: Topeca Coffee (2) | Topeca Coffee Roasters (24) | Topéca Coffee Roasters (1)
+Torreo Coffee,Torreo Coffee,merge,conformed name,5 reviews; group: Torreo Coffee (5) | Torreo Coffee Roasters (4) | Torreo Coffee and Tea (2)
+Torreo Coffee Roasters,Torreo Coffee,merge,suffix,"suffix only; shares Philadelphia, Pennsylvania with the conformed name; group: Torreo Coffee (5) | Torreo Coffee Roasters (4) | Torreo Coffee and Tea (2)"
+Torreo Coffee and Tea,Torreo Coffee,merge,suffix,"suffix only; shares Philadelphia, Pennsylvania with the conformed name; group: Torreo Coffee (5) | Torreo Coffee Roasters (4) | Torreo Coffee and Tea (2)"
+Uncommon Grounds,Uncommon Grounds,keep,none,kept: Berkeley CA; Uncommon Grounds Coffee and Tea is in Burlington VT
+Uncommon Grounds Coffee and Tea,Uncommon Grounds Coffee and Tea,keep,none,kept: Burlington VT; Uncommon Grounds is in Berkeley CA
+Van Houtte Cafe,Van Houtte Cafe,merge,conformed name,4 reviews; group: Van Houtte (1) | Van Houtte Cafe (4)
+Van Houtte,Van Houtte Cafe,merge,suffix,"suffix only; shares Montreal, Quebec with the conformed name; group: Van Houtte (1) | Van Houtte Cafe (4)"
+Water Avenue Coffee,Water Avenue Coffee,merge,conformed name,9 reviews; group: Water Avenue Coffee (9) | Water Avenue Coffee Company (5)
+Water Avenue Coffee Company,Water Avenue Coffee,merge,suffix,"suffix only; shares Portland, Oregon with the conformed name; group: Water Avenue Coffee (9) | Water Avenue Coffee Company (5)"
+Wheelys Cafe Taiwan,Wheelys Cafe Taiwan,merge,conformed name,2 reviews; group: Wheelys Cafe Taiwan (2) | Wheelys Café Taiwan (1)
+Wheelys Café Taiwan,Wheelys Cafe Taiwan,merge,accent,1 reviews; group: Wheelys Cafe Taiwan (2) | Wheelys Café Taiwan (1)
+Willoughby's Coffee & Tea,Willoughby's Coffee & Tea,merge,conformed name,59 reviews; group: Willoughby's Coffee & Tea (59) | Willoughby's Coffee and Tea (1)
+Willoughby's Coffee and Tea,Willoughby's Coffee & Tea,merge,ampersand,1 reviews; group: Willoughby's Coffee & Tea (59) | Willoughby's Coffee and Tea (1)
+Yo el Rey Roasting,Yo el Rey Roasting,merge,conformed name,2 reviews; group: Yo El Rey Roasting (1) | Yo el Rey Roasting (2)
+Yo El Rey Roasting,Yo el Rey Roasting,merge,case,1 reviews; group: Yo El Rey Roasting (1) | Yo el Rey Roasting (2)
+Yuban,Yuban,merge,conformed name,9 reviews; group: Yuban (9) | Yuban Coffee Company (1)
+Yuban Coffee Company,Yuban,merge,suffix,"suffix only; different place (White Plains, New York against Northfield, Illinois; Rye Brook, New York), merged because the name is distinctive; group: Yuban (9) | Yuban Coffee Company (1)"

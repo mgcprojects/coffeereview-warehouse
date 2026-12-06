@@ -1,0 +1,7 @@
+# Only for the LLM arms. Install torch first from the CUDA index in RUN-ON-GPU.md, then these.
+transformers>=4.56
+peft>=0.15
+accelerate>=1.6
+bitsandbytes>=0.45
+safetensors>=0.5
+tokenizers>=0.21
